@@ -17,11 +17,21 @@
 
 // create function getHumanChoice = return one of the valid choices depending on what the user inputs
     // prompt user to input rock, paper, or scissors
+    let userInput = prompt("Choose rock, paper, or scissors:").toLowerCase();
 
     // make the input not case sensitive
 
     // test what the function returns using console.log
-
+    function getHumanChoice(userInput) {
+        if (userInput === "rock") {
+            return "rock";
+        } else if (userInput === "paper") {
+            return "paper";
+        } else {
+            return "scissors";
+        }
+    }
+    console.log(getHumanChoice(userInput));
 
 
 
